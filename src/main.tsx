@@ -112,7 +112,7 @@ function App() {
       </div>
       {event && (
         <span className="muted small" role="status">
-          Updated {new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit", second: "2-digit" }).format(new Date(event.updatedAt))}
+          Last updated {new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit", second: "2-digit" }).format(new Date(event.updatedAt))}
         </span>
       )}
       {failed && <p className="notice" role="status">{site
