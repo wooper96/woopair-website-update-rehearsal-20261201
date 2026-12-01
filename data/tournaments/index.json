@@ -1,4 +1,1 @@
-{
-  "schemaVersion": 1,
-  "tournaments": []
-}
+{"schemaVersion":1,"tournaments":[{"id":"00000000-0000-0000-0000-000000000003","revision":"00000000-0000-0000-0000-000000000017","displayName":"Fictional Autumn Cup","phase":"COMPLETED","updatedAt":"2026-11-27T19:14:00Z","eventDate":"2026-11-21"}]}
